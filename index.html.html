@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Bold Leader’s Reflection — Signature 10-Question Flow</title>
+<style>
+  :root{
+    --bg:#0b1020;
+    --card:#121a33;
+    --text:#e9eef9;
+    --accent:#7aa2ff;
+    --border:#24346a;
+    --hover:#1b2550;
+    --ok:#34a853;
+  }
+  html,body{height:100%}
+  body{
+    margin:0;
+    font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;
+    color:var(--text);
+    background: radial-gradient(1200px 800px at 20% 0%, #111b3a 0%, var(--bg) 40%, #090e1a 100%);
+    display:block;
+  }
+  .wrap{ width:min(980px,94vw); margin:0 auto 40px auto; }
+  header{ text-align:center; margin:14px 0 10px }
+  h1{ margin:0; font-size:28px; color:#dbe6ff; letter-spacing:.2px }
+  p.sub{ margin:6px 0 0; color:#a9b6e6 }
+  .card{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:16px;
+    padding:18px;
+    box-shadow:0 10px 28px rgba(0,0,0,0.25)
+  }
+  .btn{
+    display:inline-block;
+    background:linear-gradient(90deg,#3658ff,#7aa2ff);
+    color:#fff;
+    padding:10px 14px;
+    border-radius:10px;
+    font-weight:700;
+    text-decoration:none;
+    border:0;
+    cursor:pointer;
+  }
+  .btn.ghost{
+    background:transparent;
+    border:1px solid var(--accent);
+    color:#dbe6ff;
+  }
+  .row{ display:grid; grid-template-columns:1fr; gap:14px; }
+  .field{
+    background:#0f1834;
+    border:1px solid #24346a;
+    border-radius:12px;
+    padding:12px;
+  }
+  .field label{
+    display:block;
+    font-weight:700;
+    margin-bottom:6px;
+    color:#eaf0ff;
+  }
+  .stage{ font-size:12px; color:#9db2ff; margin-bottom:6px }
+  textarea{
+    width:100%;
+    min-height:96px;
+    resize:vertical;
+    font:inherit;
+    color:#e9eef9;
+    background:transparent;
+    border:0;
+    outline:none;
+  }
+  .hint{
+    font-size:12px;
+    color:#9db2ff;
+    display:flex;
+    justify-content:space-between;
+  }
+  .actions{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+    justify-content:flex-end;
+    margin-top:14px;
+    align-items:center;
+  }
+  .actions .left{
+    margin-right:auto;
+    display:flex;
+    gap:10px;
+    align-items:center;
+  }
+  footer{
+    margin-top:12px;
+    font-size:12px;
+    color:#8aa0e9;
+    text-align:center;
+  }
+  #toast{
+    position:fixed;
+    left:50%;
+    transform:translateX(-50%);
+    bottom:90px;
+    background:#101a3a;
+    color:#fff;
+    border:1px solid #2a3b79;
+    padding:10px 14px;
+    border-radius:12px;
+    display:none;
+    z-index:9999;
+  }
+  .prog{
+    height:10px;
+    background:#0f1834;
+    border-radius:999px;
+    overflow:hidden;
+    border:1px solid #24346a;
+    margin:10px 0 12px;
+  }
+  .prog > i{
+    display:block;
+    height:100%;
+    width:0%;
+    background:linear-gradient(90deg,#3658ff,#7aa2ff);
+  }
+  .badge{
+    display:inline-block;
+    font-size:11px;
+    border:1px solid #2c3f82;
+    padding:2px 8px;
+    border-radius:999px;
+    color:#a9b6e6;
+  }
+
+  /* Page containers */
+  #landingPage,
+  #bridgePage,
+  #questionsPage,
+  #previewPage{
+    width:min(980px,94vw);
+    margin:32px auto 40px auto;
+  }
+
+  /* Simple fade-in effect */
+  .page{
+    animation: fadeIn .35s ease-out;
+  }
+  @keyframes fadeIn{
+    from{opacity:0; transform:translateY(6px);}
+    to{opacity:1; transform:translateY(0);}
+  }
+</style>
+</head>
+<body>
+
+<!-- PAGE 1: LANDING / RESONANCE -->
+<section id="landingPage" class="page">
+  <div style="background:#121a33;border:1px solid #24346a;border-radius:16px;padding:24px;box-shadow:0 10px 28px rgba(0,0,0,.25);">
+    <h2 style="margin-top:0;color:#dbe6ff;font-size:26px;text-align:center;">
+      Do any of the below resonate with you?
+    </h2>
+    <div style="margin-top:18px;color:#e9eef9;line-height:1.7;font-size:14px;">
+      <p style="margin:8px 0;">“I’ve read so much (Books, webinars, podcasts, contents on professional platforms), but I still don’t know what to actually do next in my context…Great ideas, Zero integration to my routine”</p>
+      <p style="margin:8px 0;">“My potential gets discussed once a year (Performance reviews, 9-box grids etc.) in a room I’m not even part of — but this sytem doesn't give me a personal, ongoing process to work on it…”</p>
+      <p style="margin:8px 0;">“I feel good in coaching or training programs, but nothing in my week-to-week actually changes…one workshop, two days of inspiration - Episodic, not continious”</p>
+      <p style="margin:8px 0;">“I write. I vent. But I don’t see a storyline or movement coming out of it… they collect thoughts but don't connect dots to career outcomes”</p>
+      <p style="margin:8px 0;">“I’m busy. I deliver (Performance or Productivity tools). But I’m not sure I’m moving in the right direction… They track tasks, not transformation”</p>
+      <p style="margin:8px 0;">“I prefer a private space for my reflections — I’m not always comfortable sharing my challenges or receiving advice shaped by others’ experiences.”</p>
+    </div>
+
+    <div style="text-align:center;margin-top:22px;">
+      <button id="goToBridge"
+        style="border:0;border-radius:999px;padding:10px 20px;font-weight:600;font-size:14px;
+               background:linear-gradient(90deg,#3658ff,#7aa2ff);color:#ffffff;cursor:pointer;">
+        If yes, Welcome to Mycareerreflection →
+      </button>
+      <div style="font-size:11px;color:#9db2ff;margin-top:6px;">
+        You’ll move into a short explanation and then a 10-question reflection sampler.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PAGE 2: FROM ENDLESS THINKING TO VISIBLE MOVEMENT -->
+<section id="bridgePage" class="page" style="display:none;">
+  <div style="background:#121a33;border:1px solid #24346a;border-radius:16px;padding:24px;box-shadow:0 10px 28px rgba(0,0,0,.25);position:relative;">
+    <!-- Badge -->
+    <div style="position:absolute;top:14px;right:18px;background:rgba(122,162,255,0.14);border:1px solid #7aa2ff;border-radius:999px;padding:3px 10px;font-size:11px;color:#c5d3ff;">
+      Prototype · Reflection Sampler
+    </div>
+
+    <h2 style="margin-top:0;color:#dbe6ff;font-size:26px;text-align:center;">
+      From Endless Thinking to Visible Movement
+    </h2>
+    <p style="text-align:center;color:#9db2ff;margin-top:6px;">
+      Why reflection alone isn’t giving you the progress you expected.
+    </p>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:26px;">
+      <!-- LEFT: The Real Challenge -->
+      <div style="background:#0f1834;border:1px solid #24346a;border-radius:18px;padding:20px;">
+        <h3 style="color:#e9eef9;margin:0 0 10px 0;font-size:18px;">
+          😤 The Real Challenge
+        </h3>
+        <p style="color:#e9eef9;line-height:1.55;">
+          Most professionals <strong>try to reflect</strong> — on their day, their habits, their
+          performance — but end up <strong>overthinking instead of progressing.</strong>
+        </p>
+        <p style="color:#e9eef9;line-height:1.55;">
+          Thoughts keep looping:
+        </p>
+        <ul style="color:#e9eef9;line-height:1.55;margin-left:20px;">
+          <li>“Could I have handled that better?”</li>
+          <li>“What should I do next?”</li>
+          <li>“Am I missing something?”</li>
+        </ul>
+        <p style="color:#e9eef9;line-height:1.55;">
+          But nothing solid comes out of it: no clear next step, no concrete change in routine,
+          no visible shift in behaviour. You feel like you’re putting in mental effort, but
+          <strong>very little actually moves.</strong>
+        </p>
+        <p style="color:#9db2ff;font-style:italic;line-height:1.55;">
+          “I want to grow, but I don’t know what exactly to change.”
+        </p>
+      </div>
+
+      <!-- RIGHT: What This Tool Fixes -->
+      <div style="background:#0f1834;border:1px solid #24346a;border-radius:18px;padding:20px;">
+        <h3 style="color:#e9eef9;margin:0 0 10px 0;font-size:18px;">
+          🟪 What This Tool Fixes
+        </h3>
+        <p style="color:#e9eef9;line-height:1.55;">
+          <strong>MyCareerReflection</strong> is designed to fix the frustration and break that loop.
+        </p>
+        <p style="color:#e9eef9;line-height:1.55;">
+          Instead of leaving you alone with endless thoughts, it gives you a simple structure to:
+        </p>
+        <ul style="color:#e9eef9;line-height:1.55;margin-left:20px;">
+          <li>Turn scattered thinking into <strong>focused reflection</strong>.</li>
+          <li>Turn reflection into <strong>clarity</strong> about what really matters.</li>
+          <li>Turn clarity into <strong>small, concrete actions</strong>.</li>
+          <li>Turn actions into <strong>visible movement</strong> you can track.</li>
+        </ul>
+        <p style="color:#7aa2ff;font-weight:600;margin-top:12px;line-height:1.55;">
+          One reflection at a time, you move from “I’m endlessly thinking” to
+          “I can see myself changing.”
+        </p>
+      </div>
+    </div>
+
+    <div style="margin-top:26px;display:flex;justify-content:space-between;">
+      
+  <!-- BACK BUTTON LEFT -->
+  <button class="btn ghost" id="backFromBridge" type="button">
+    ← Back
+  </button>
+
+  <!-- NEXT BUTTON RIGHT -->
+  <button class="btn" id="goToQuestions" type="button">
+    Move to experience the flow →
+  </button>
+
+</div>
+
+  </div>
+</section>
+
+<!-- PAGE 3: 10-QUESTION FLOW -->
+<div id="questionsPage" class="page" style="display:none;">
+  <div class="wrap">
+    <header>
+      <h1>Bold Leader’s Reflection — 10-Question Flow</h1>
+      <p class="sub">A guided mini-journey from insight to a small, visible next move.</p>
+    </header>
+
+    <div class="card">
+      <div class="prog" aria-hidden="true"><i id="bar"></i></div>
+      <div id="qwrap" class="row"></div>
+      <div class="actions">
+  
+  <div class="left">
+
+    <!-- BACK BUTTON LEFT -->
+    <button class="btn ghost" id="backFromQuestions" type="button">
+      ← Back
+    </button>
+
+    <button class="btn ghost" id="previewBtn" type="button">
+      Preview the play sample
+    </button>
+
+  </div>
+
+  <button class="btn" id="feedbackBtn" type="button">
+    Give feedback
+  </button>
+</div>
+
+    </div>
+
+    <footer>
+      © 2025 Vidhur Talent Synergy Solutions · Signature Sampler ·
+      <span class="mini">Your notes stay on this device</span>
+    </footer>
+  </div>
+</div>
+
+
+<div id="toast" role="status" aria-live="polite">Saved locally</div>
+
+<script>
+(function(){
+  const landing   = document.getElementById("landingPage");
+  const bridge    = document.getElementById("bridgePage");
+  const questions = document.getElementById("questionsPage");
+  const preview   = document.getElementById("previewPage");
+
+  const goToBridge      = document.getElementById("goToBridge");
+  const goToQuestions   = document.getElementById("goToQuestions");
+  const previewBtn      = document.getElementById("previewBtn");
+  const backToQuestions = document.getElementById("backToQuestions");
+  const feedbackBtn     = document.getElementById("feedbackBtn");
+  const backFromBridge = document.getElementById("backFromBridge");
+  const backFromQuestions = document.getElementById("backFromQuestions");
+
+
+  const formUrl = "https://docs.google.com/forms/d/1HvYbI_cjYOZ4Ha1ZWPoBob6okwkr6yOWnni0VHtJTtc/edit?pli=1";
+
+  function showPage(which){
+    landing.style.display   = (which === "landing")   ? "block" : "none";
+    bridge.style.display    = (which === "bridge")    ? "block" : "none";
+    questions.style.display = (which === "questions") ? "block" : "none";
+   
+    window.scrollTo({top:0,behavior:"smooth"});
+  }
+
+  if(goToBridge){
+    goToBridge.onclick = () => showPage("bridge");
+  }
+if(backFromBridge){
+    backFromBridge.onclick = () => showPage("landing");
+}
+
+if(backFromQuestions){
+    backFromQuestions.onclick = () => showPage("bridge");
+
+
+}
+
+  if(goToQuestions){
+    goToQuestions.onclick = () => showPage("questions");
+  }
+if(previewBtn){
+  previewBtn.onclick = () => {
+    window.open("bold_playbook_prototype.html", "_blank", "noopener");
+  };
+}
+  if(backToQuestions){
+    backToQuestions.onclick = () => showPage("questions");
+  }
+  if(feedbackBtn){
+    feedbackBtn.onclick = () => {
+      window.open(formUrl, "_blank", "noopener");
+    };
+  }
+
+  // 10-question flow: local storage, autosave, progress
+  const qwrap = document.getElementById("qwrap");
+  const toast = document.getElementById("toast");
+  const bar   = document.getElementById("bar");
+
+  const KEY_PREFIX = "sigflow_v2:";
+  const flow = [
+    { stage:"Stage 1 • Curiosity", q:"What feels unclear or stuck right now — something you keep thinking about but haven’t yet acted on?", id:"Q1" },
+    { stage:"Stage 1 • Curiosity", q:"If that were to change, what difference would it make — for you or people around you?", id:"Q2" },
+    { stage:"Stage 2 • Barriers", q:"What’s the biggest story you tell yourself that stops you from moving forward?", id:"Q3" },
+    { stage:"Stage 2 • Barriers", q:"What do recent signals (feedback, reactions, reviews) reveal about how others see your readiness?", id:"Q4" },
+    { stage:"Stage 3 • Action", q:"If you could start small, what’s one visible action you could take within 48 hours?", id:"Q5" },
+    { stage:"Stage 3 • Action", q:"What support, rhythm, or accountability would make it easier to sustain that move?", id:"Q6" },
+    { stage:"Stage 4 • Strength", q:"What hidden strength or quality do others often miss about you — and how might you bring it into play now?", id:"Q7" },
+    { stage:"Stage 4 • Strength", q:"If you could reset one part of your role or approach, what would you redefine first?", id:"Q8" },
+    { stage:"Stage 5 • Anchor", q:"What new story about yourself do you want to believe from this moment on?", id:"Q9" },
+    { stage:"Stage 5 • Anchor", q:"What one commitment will you carry forward after this reflection — however small?", id:"Q10" }
+  ];
+
+  const ids = [];
+
+  if(qwrap && bar && toast){
+    flow.forEach((item, idx)=>{
+      const fid = "q_" + item.id;
+      ids.push(fid);
+
+      const saved = localStorage.getItem(KEY_PREFIX + fid) || "";
+
+      const block = document.createElement("div");
+      block.className = "field";
+      block.innerHTML = `
+        <div class="stage">${item.stage}</div>
+        <label for="${fid}">${idx+1}) ${item.q}</label>
+        <textarea id="${fid}" placeholder="Type 1–3 lines."></textarea>
+        <div class="hint"><span>Auto-saves locally</span><span id="c_${fid}">${saved.length} chars</span></div>
+      `;
+      qwrap.appendChild(block);
+
+      const ta = block.querySelector("textarea");
+      ta.value = saved;
+      ta.addEventListener("input", ()=>{
+        localStorage.setItem(KEY_PREFIX + fid, ta.value);
+        updateCounter(fid);
+        updateProgress();
+        flashToast();
+      });
+    });
+
+    function updateCounter(fid){
+      const el = document.getElementById("c_" + fid);
+      const ta = document.getElementById(fid);
+      if(el && ta) el.textContent = (ta.value || "").length + " chars";
+    }
+
+    function updateProgress(){
+      const total = ids.reduce((n, fid)=>
+        n + ((document.getElementById(fid).value || "").trim().length > 0 ? 1 : 0), 0
+      );
+      bar.style.width = (total / ids.length * 100) + "%";
+    }
+
+    let t;
+    function flashToast(){
+      clearTimeout(t);
+      toast.style.display = "block";
+      t = setTimeout(()=> toast.style.display = "none", 900);
+    }
+
+    updateProgress();
+  }
+
+  // default: show landing page first
+  showPage("landing");
+})();
+</script>
+</body>
+</html>
